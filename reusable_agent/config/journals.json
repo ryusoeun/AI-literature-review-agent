@@ -1,0 +1,61 @@
+{
+  "start_year": 2010,
+  "rows_per_request": 100,
+  "journals": [
+    {
+      "name": "Public Administration Review",
+      "field": "public administration",
+      "crossref_query": "Public Administration Review",
+      "issns": ["1540-6210", "0033-3352"]
+    },
+    {
+      "name": "Journal of Public Administration Research and Theory",
+      "short_name": "JPART",
+      "field": "public administration",
+      "crossref_query": "Journal of Public Administration Research and Theory",
+      "issns": ["1477-9803", "1053-1858"]
+    },
+    {
+      "name": "Public Management Review",
+      "field": "public management",
+      "crossref_query": "Public Management Review",
+      "issns": ["1471-9045", "1471-9037"]
+    },
+    {
+      "name": "Organization Science",
+      "field": "organization studies",
+      "crossref_query": "Organization Science",
+      "issns": ["1526-5455", "1047-7039"]
+    },
+    {
+      "name": "Management Science",
+      "field": "management",
+      "crossref_query": "Management Science",
+      "issns": ["1526-5501", "0025-1909"]
+    },
+    {
+      "name": "Administrative Science Quarterly",
+      "field": "organization studies",
+      "crossref_query": "Administrative Science Quarterly",
+      "issns": ["1930-3815", "0001-8392"]
+    },
+    {
+      "name": "American Sociological Review",
+      "field": "sociology",
+      "crossref_query": "American Sociological Review",
+      "issns": ["1939-8271", "0003-1224"]
+    },
+    {
+      "name": "American Journal of Sociology",
+      "field": "sociology",
+      "crossref_query": "American Journal of Sociology",
+      "issns": ["1537-5390", "0002-9602"]
+    },
+    {
+      "name": "Social Forces",
+      "field": "sociology",
+      "crossref_query": "Social Forces",
+      "issns": ["1534-7605", "0037-7732"]
+    }
+  ]
+}
